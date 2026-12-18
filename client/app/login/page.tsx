@@ -11,7 +11,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Spinner } from "@/components/ui/spinner";
 import { cn } from "@/lib/utils";
 import { useCurrentUser } from "@/hooks/use-auth";
-
+import { getGithubLoginUrl } from "@/lib/api";
 function LoginLoading() {
     return (
         <div className="flex min-h-svh items-center justify-center bg-background">
@@ -38,10 +38,9 @@ const LoginContent = () => {
         return <LoginLoading />
     }
 // doubtful
-    const handleGithubLogin = () => {
-        // Redirect to your Spring Boot backend OAuth2 endpoint
-        window.location.href = `http://localhost:8080/oauth2/authorization/github?next=${encodeURIComponent(next)}`;
-    };
+   const handleGithubLogin = () => {
+  window.location.href = getGithubLoginUrl(next);
+};
 
     return (
         <div className="flex min-h-screen flex-col items-center justify-center bg-gradient-to-br from-background via-background to-muted/30 p-4 sm:p-8">
