@@ -166,9 +166,9 @@ export default function HomePage() {
                 <div className="mb-2 flex h-12 w-12 items-center justify-center rounded-xl bg-primary/10 backdrop-blur-md">
                   <Database className="size-6 text-primary" />
                 </div>
-                <CardTitle className="text-xl">Vector Code Indexing</CardTitle>
+                <CardTitle className="text-xl">GitHub Repository Integration</CardTitle>
                 <CardDescription>
-                  Parses and breaks your code into semantic chunks stored in PgVector with 3072-dimensional embeddings.
+                 Allows developers to connect their GitHub accounts and access their repositories for code analysis..
                 </CardDescription>
               </CardHeader>
               <CardContent className="text-xs text-muted-foreground">
@@ -214,9 +214,9 @@ export default function HomePage() {
                 <div className="mb-2 flex h-12 w-12 items-center justify-center rounded-xl bg-primary/10 backdrop-blur-md">
                   <GitBranch className="size-6 text-primary" />
                 </div>
-                <CardTitle className="text-xl">GitHub OAuth Auth</CardTitle>
+                <CardTitle className="text-xl">Context-Aware Responses </CardTitle>
                 <CardDescription>
-                  Secure authentication via GitHub OAuth 2.0 ensuring seamless repository integration.
+                 Generates answers using retrieved repository information rather than relying entirely on general AI knowledge.
                 </CardDescription>
               </CardHeader>
               <CardContent className="text-xs text-muted-foreground">
@@ -230,9 +230,9 @@ export default function HomePage() {
                 <div className="mb-2 flex h-12 w-12 items-center justify-center rounded-xl bg-primary/10 backdrop-blur-md">
                   <Cpu className="size-6 text-primary" />
                 </div>
-                <CardTitle className="text-xl">Spring AI & Gemini 2.0</CardTitle>
+                <CardTitle className="text-xl">Semantic Code Search</CardTitle>
                 <CardDescription>
-                  Powered by Spring Boot 3 enterprise backend and Google Gemini 2.0 Flash for lightning inference.
+                 Uses vector embeddings to retrieve relevant code sections based on the meaning and context of a query.
                 </CardDescription>
               </CardHeader>
               <CardContent className="text-xs text-muted-foreground">
@@ -246,9 +246,9 @@ export default function HomePage() {
                 <div className="mb-2 flex h-12 w-12 items-center justify-center rounded-xl bg-primary/10 backdrop-blur-md">
                   <Zap className="size-6 text-primary" />
                 </div>
-                <CardTitle className="text-xl">Background Processing</CardTitle>
+                <CardTitle className="text-xl">AI-Powered Developer Assistance </CardTitle>
                 <CardDescription>
-                  Async background workers index files without blocking UI or chat operations.
+                 Helps developers understand existing codebases and find relevant implementation details.
                 </CardDescription>
               </CardHeader>
               <CardContent className="text-xs text-muted-foreground">
