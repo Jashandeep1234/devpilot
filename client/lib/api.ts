@@ -72,9 +72,15 @@ export type user={
 export function getApiBaseUrl(){
     return process.env.NEXT_PUBLIC_API_BASE_URL || "";
 }
- export function getGithubLoginUrl(next:string){
-    return `http://localhost:8080/oauth2/authorization/github?next=${next}`;
- }
+
+export function getGithubLoginUrl(next: string) {
+  const baseUrl = (
+    getApiBaseUrl() || "http://localhost:8080"
+  ).replace(/\/$/, "");
+
+  return `${baseUrl}/oauth2/authorization/github?next=${encodeURIComponent(next)}`;
+}
+
 
  async function parseError(res : Response):Promise<String>{
     try{
